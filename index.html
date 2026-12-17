@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Finanzas</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/logo-192.png" type="image/png">
+  <meta name="theme-color" content="#facc15">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="marca">
+        <img src="icons/logo-192.png" alt="Logo Mis Finanzas" class="logo-app">
+        <h1>Mis Finanzas</h1>
+      </div>
+      <div class="resumen">
+        <div class="card">
+          <span>Ingresos</span>
+          <strong id="total-ingresos" class="verde">S/ 0.00</strong>
+        </div>
+        <div class="card">
+          <span>Egresos</span>
+          <strong id="total-egresos" class="rojo">S/ 0.00</strong>
+        </div>
+        <div class="card total">
+          <span>Balance</span>
+          <strong id="balance">S/ 0.00</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="formulario">
+      <h2>Registrar movimiento</h2>
+      <form id="form-movimiento">
+        <select id="tipo" required>
+          <option value="Ingreso">Ingreso</option>
+          <option value="Egreso">Egreso</option>
+        </select>
+        <input type="text" id="concepto" placeholder="Concepto (ej. Venta, Almuerzo)" required>
+        <input type="number" id="monto" step="0.01" min="0.01" placeholder="Monto (S/)" required>
+        <button type="submit" id="btn-guardar">Guardar</button>
+      </form>
+      <p id="estado" class="estado"></p>
+    </section>
+
+    <section class="historial">
+      <h2>Historial reciente</h2>
+      <ul id="lista-movimientos"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

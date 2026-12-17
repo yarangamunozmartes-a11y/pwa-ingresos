@@ -1,0 +1,163 @@
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --texto: #0f172a;
+  --acento: #facc15;
+  --acento-hover: #eab308;
+  --verde: #16a34a;
+  --rojo: #dc2626;
+  --borde: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--texto);
+  padding: 16px;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.logo-app {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.resumen {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--borde);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card.total {
+  grid-column: span 2;
+  background: #fef9c3;
+  border-color: var(--acento);
+  text-align: center;
+}
+
+.card span {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.card strong {
+  font-size: 1.25rem;
+}
+
+.verde { color: var(--verde); }
+.rojo { color: var(--rojo); }
+
+.formulario, .historial {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--borde);
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+select, input, button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+  font-size: 1rem;
+}
+
+button {
+  background: var(--acento);
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: var(--acento-hover);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.estado {
+  font-size: 0.85rem;
+  margin-top: 8px;
+  text-align: center;
+  min-height: 18px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid var(--borde);
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-fecha {
+  font-size: 0.75rem;
+  color: #64748b;
+}
